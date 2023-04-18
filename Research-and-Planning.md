@@ -2,6 +2,14 @@
 
 Research and Planning
 
+## Site map 
+
+This show of what we need to design, of pages 
+
+1. HOME
+This shows will display product, I think i want to have category of image. 
+  
+
 ## User Data
 
 ### New user  
