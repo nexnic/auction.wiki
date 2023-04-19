@@ -119,5 +119,66 @@ A strings array of media URLs for the listing.
 ```
 created //String
 ```
-The date the listing was last updated
+The date the listing was last updated.
 
+```
+updated //string
+```
+The data the listing was last updated.
+
+```
+endsAt //String
+```
+
+```
+_count //object
+```
+A JSON object containing the number of bids for the listing.
+
+
+### Query parameters 
+
+Not all of the properties of a post are retyrned by default. You can use the following optional query parameters to include additional properties in the response 
+
+**Parameter**
+
+```
+_seller //boolean
+```
+A JSON Object containing the seller name, email and avatar
+
+```
+_bids //boolean
+```
+An array of objects. containing bids for the listing. Each bid consists of an id, amount, bidderName and created date. 
+
+Exempal 
+
+```
+{
+  "id": "string",
+  "title": "string",
+  "description": "string",
+  "tags": ["string"],
+  "media": ["https://url.com/image.jpg"],
+  "created": "2020-01-01T00:00:00.000Z",
+  "updated": "2020-01-01T00:00:00.000Z",
+  "endsAt": "2020-01-01T00:00:00.000Z",
+  "seller": {
+    "name": "string",
+    "email": "user@example.com",
+    "avatar": "https://url.com/image.jpg"
+  },
+  "bids": [
+    {
+      "id": "string",
+      "amount": 0,
+      "bidderName": "string",
+      "created": "2020-01-01T00:00:00.000Z"
+    }
+  ],
+  "_count": {
+    "bids": 0
+  }
+}
+```
