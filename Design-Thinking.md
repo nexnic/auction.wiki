@@ -5,7 +5,11 @@ Design Thinking is a problem-solving approach that focuses on understanding user
 
 ## Empathize
 
+## Define
 
+## Ideate
+
+## Prototype
 
 
 
