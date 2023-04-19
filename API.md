@@ -65,6 +65,59 @@ Response
 
 You can now use this accessToken for Bearer token Authorization header for all /auction endpoints.
 
+### Authorization header 
 
+Example of sending Authorization header.
 
+```
+const options = {
+  headers: {
+    Authorization: 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....',
+  },
+}
+ 
+const response = await fetch(`${API_BASE_URL}/auction/listings`, options)
+const data = await response.json()
+```
+
+## Listings
+
+This endpoint allow you to create, read, delete and update listings
+They are created by User and they can bid on other bid,
+
+This sortable endpoint. you can use the limit and offset query parameters to paginate that result you can also use the sort and sortOrder query. paramenters to sort the results. 
+
+### The Listing model 
+
+**Properties**
+
+```
+id //String 
+``` 
+The unique identifier for listing.
+
+```
+title //String
+```
+The title of the listing.
+
+```
+description //string
+```
+The description of the listing.
+
+```
+tags //array
+```
+A string array of tags for the listing.
+
+```
+media //array 
+```
+A strings array of media URLs for the listing. 
+
+```
+created //String
+```
+The date the listing was last updated
 
