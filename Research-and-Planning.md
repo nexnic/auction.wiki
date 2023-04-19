@@ -2,34 +2,7 @@
 
 Research and Planning
 
-## Site map 
 
-This show of what we need to design, of pages 
-
-**Loading**
-Loading screen will api is loading 
-**Requiremens**
-
-
-**HOME**
-This shows will display product, I think i want to have category of image. 
-**Requiremens** 
-
-  
-**Profile**
-User Profiles where user can veiw and edit info about user  
-**Requiremens**
-
-**Profiles**
-User profiles is overview 
-**Requiremens**
-
-**Listings**
-
-**Requiremens**
-
-**Listing Page** 
-**Requiremens**
 
 
 ## requirements
