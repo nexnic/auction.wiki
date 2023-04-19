@@ -182,3 +182,64 @@ Exempal
   }
 }
 ```
+
+### Filtering 
+
+You can filter for active listings by using the _active query flag.
+
+You can filter based on an entry in the tags array by using the _tag query flag. you may only filter by one tags at a time. 
+
+**Parameters**
+
+```
+_tag //String 
+```
+if set, the results will be filered by this tag.
+
+```
+_active //String 
+```
+if set to `true` only active posts will be returned.
+
+One example of query filtering for active listing with the my_tag tag.
+
+```
+GET /auction/listings?_tag=my_tag&_active=true
+```
+
+This endpoint will return all listing in an array 
+
+**Response**
+
+```
+[
+  {
+    "id": "string",
+    "title": "string",
+    "description": "string",
+    "tags": ["string"],
+    "media": ["https://url.com/image.jpg"],
+    "created": "2020-01-01T00:00:00.000Z",
+    "updated": "2020-01-01T00:00:00.000Z",
+    "endsAt": "2020-01-01T00:00:00.000Z",
+    "_count": {
+      "bids": 0
+    }
+  },
+  {
+    "id": "string",
+    "title": "string",
+    "description": "string",
+    "tags": ["string"],
+    "media": ["https://url.com/image.jpg"],
+    "created": "2020-01-01T00:00:00.000Z",
+    "updated": "2020-01-01T00:00:00.000Z",
+    "endsAt": "2020-01-01T00:00:00.000Z",
+    "_count": {
+      "bids": 0
+    }
+  }
+  // ...
+]
+
+```
