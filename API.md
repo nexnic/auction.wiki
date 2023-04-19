@@ -360,4 +360,154 @@ This endpoint allows for the creation of a new bid on a listing
 }
 ```
 
+##Profiles 
 
+### Properties 
+
+```
+name //String
+```
+The unique name of the profile.
+
+```
+email //String
+```
+The email address of the profile.
+
+```
+avatar //string
+```
+The URL of the profile avatar image.
+
+```
+credits //integer 
+```
+The number of credits the profile has.
+
+```
+wins //array
+```
+A string array of ids of the listings the profile has won.
+
+```
+_count //object
+```
+A JSON object containing the number of listings for the profile
+
+### Query Parameters 
+
+**Parameters
+
+```
+_listings //boolean
+```
+if set to `true`, returns the listings that belong to the profile. 
+
+Example with all optional 
+
+```
+{
+  "name": "string",
+  "email": "user@example.com",
+  "avatar": "https://url.com/image.jpg",
+  "credits": 0,
+  "wins": ["string"],
+  "listings": [
+    {
+      "id": "string",
+      "title": "string",
+      "description": "string",
+      "media": ["https://url.com/image.jpg"],
+      "created": "2020-01-01T00:00:00.000Z",
+      "updated": "2020-01-01T00:00:00.000Z",
+      "endsAt": "2020-01-01T00:00:00.000Z"
+    }
+  ],
+  "_count": {
+    "listings": 0
+  }
+}
+```
+
+### All entries 
+
+```
+GET /auction/profiles 
+```
+
+**Response**
+```
+[
+  {
+    "name": "string",
+    "email": "user@example.com",
+    "avatar": "https://url.com/image.jpg",
+    "credits": 0,
+    "wins": ["string"],
+    "_count": {
+      "listings": 0
+    }
+  },
+  {
+    "name": "string",
+    "email": "user@example.com",
+    "avatar": "https://url.com/image.jpg",
+    "credits": 0,
+    "wins": ["string"],
+    "_count": {
+      "listings": 0
+    }
+  }
+]
+```
+
+### Single entry
+
+```
+GET /auction/profiles/<name>
+
+This endpoint returns a single registered profile 
+
+**Response**
+
+```
+{
+  "name": "string",
+  "email": "user@example.com",
+  "avatar": "https://url.com/image.jpg",
+  "credits": 0,
+  "wins": ["string"],
+  "_count": {
+    "listings": 0
+  }
+}
+```
+
+### Update entry media 
+
+```
+PUT /auction/profiles/<name>/media
+```
+This endpoint allow for profile avatar images to be set or changed
+
+**Request**
+```
+{
+   "avatar": "https://url.com/image.png" // Required
+}
+
+**Request**
+```
+{
+  "name": "string",
+  "email": "user@example.com",
+  "avatar": "https://url.com/image.jpg",
+  "credits": 0,
+  "wins": ["string"],
+  "_count": {
+    "listings": 0
+  }
+}
+```
+
+### All listings by profile
