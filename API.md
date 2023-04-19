@@ -511,3 +511,43 @@ This endpoint allow for profile avatar images to be set or changed
 ```
 
 ### All listings by profile
+
+```
+GET /auction/profiles/<name>/listings
+```
+
+This endpoint return all listings created by profile
+
+**Response**
+```
+[
+  {
+    "id": "string",
+    "title": "string",
+    "description": "string",
+    "media": ["https://url.com/image.jpg"],
+    "tags": ["string"],
+    "created": "2020-01-01T00:00:00.000Z",
+    "updated": "2020-01-01T00:00:00.000Z",
+    "endsAt": "2020-01-01T00:00:00.000Z",
+    "_count": {
+      "bids": 0
+    }
+  },
+  {
+    "id": "string",
+    "title": "string",
+    "description": "string",
+    "media": ["https://url.com/image.jpg"],
+    "tags": ["string"],
+    "created": "2020-01-01T00:00:00.000Z",
+    "updated": "2020-01-01T00:00:00.000Z",
+    "endsAt": "2020-01-01T00:00:00.000Z",
+    "_count": {
+      "bids": 0
+    }
+  }
+  // ...
+]
+```
+
