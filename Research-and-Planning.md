@@ -32,63 +32,6 @@ User profiles is overview
 **Requiremens**
 
 
-**
-## User Data
-
-### New user  
-
-1. Name 
-2. Email
-3. avatar 
-4. Password
-
-### Login
-
-1. User Name
-2. User email 
-
-### User Profile 
-
-1. Name 
-2. email 
-3. avatar 
-4. Credits 
-5. Listings
-5.1 id 
-5.2 title
-5.3 description 
-5.4 media 
-5.5 tags 
-5.6 created 
-5.7 updated 
-5.8 endsAt 
-6 wins 
-7 count
-
-Listings
-
-1 id 
-2. title 
-3. description 
-4. media 
-5. tags 
-6. created 
-7. updated 
-8. endsAt 
-9. bids 
-9.1 id 
-9.2 amount 
-9.3 bidderName
-9.4 created
-10 seller 
-10.1 name
-10.2 email
-10.3 avatar 
-10.4 wins 
-11 count 
-11.1 bids 
- 
-
 ## requirements
 
 ### User Stories 
