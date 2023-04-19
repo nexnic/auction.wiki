@@ -1,6 +1,36 @@
-# color pallete
+# Introduction 
 
-## Primary Color 
-   #2C4C73 
+The purpose of this document is to outline the design for a website Auction that will be used as
+the basis for creating multiple websites. 
 
-   #C99000
+## Audience 
+The target audience for this website are businesses and individuals who ned professional and visually appealing website. 
+
+## Design Goals
+The design goals for this website. 
+
+- Clean and modern design that is visually appealing 
+- User-friendly navigation to make it easy for visitors to find what they are looking for 
+- Responsive design that will look great on any device 
+- Customizable layout and color scheme to meet the needs of different clients 
+- SEO-friendly design to help improve search engine rankings
+- Fast loading time to ensure a positive user experience 
+
+## Design Elements 
+
+The following design elements will be incorporated into the website
+
+- A top navigation bar with drop-down menu for profile, logo, search bar 
+- A bottom navigation bar with drop-up menu for home, profile's, filter, 
+- Laze loading api
+- A footer with links to important pages and contact information.
+- Customizable color schemes and layout options to meet the needs of different clients(WCA 3) 
+- SEO- Friendly design elements such as meta tags, alt tags and clean code for faster loading times
+
+## Layout 
+
+## Color Scheme:
+
+## Typography 
+
+## Conclusion: 
