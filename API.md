@@ -243,3 +243,121 @@ This endpoint will return all listing in an array
 ]
 
 ```
+
+### Single entry 
+
+```
+GET /auction/listing/<id>
+```
+
+This endpoint will only return a singel listing 
+
+**Response**
+```
+{
+  "id": "string",
+  "title": "string",
+  "description": "string",
+  "tags": ["string"],
+  "media": ["https://url.com/image.jpg"],
+  "created": "2020-01-01T00:00:00.000Z",
+  "updated": "2020-01-01T00:00:00.000Z",
+  "endsAt": "2020-01-01T00:00:00.000Z",
+  "_count": {
+    "bids": 0
+  }
+}
+```
+
+### Create entry 
+
+POST /auction/listings
+
+This endpoint allows for the creation of a new listing. The title and endsAt properties are required, but we recommend including the description and media properties as well.
+
+**Request**
+```
+{
+  "title": "string", // Required
+  "description": "string", // Optional
+  "tags": ["string"], // Optional
+  "media": ["https://url.com/image.jpg"], // Optional
+  "endsAt": "2020-01-01T00:00:00.000Z" // Required - Instance of new Date()
+}
+```
+
+**Response**
+```
+{
+  "id": "string",
+  "title": "string",
+  "description": "string",
+  "tags": ["string"],
+  "media": ["https://url.com/image.jpg"],
+  "created": "2020-01-01T00:00:00.000Z",
+  "updated": "2020-01-01T00:00:00.000Z",
+  "endsAt": "2020-01-01T00:00:00.000Z",
+  "_count": {
+    "bids": 0
+  }
+}
+```
+
+### Update Entry 
+
+```
+PUT /auction/listings/<id>
+```
+
+This endpoint allows for the updating of a listing.
+
+**Request**
+
+```
+{
+  "title": "string", // Optional
+  "description": "string", // Optional
+  "tags": ["string"], // Optional
+  "media": ["https://url.com/image.jpg"] // Optional
+}
+```
+
+### Delete entry
+
+```
+DELETE /auction/listings/<id>
+```
+
+This endpoint deletes an entry based on its id and returns nothing
+
+### Bid on entry
+```
+POST /auction/listings/<id>/bids
+```
+This endpoint allows for the creation of a new bid on a listing 
+
+**Request**
+```
+{
+  "amount": 0
+}
+```
+
+**Response**
+```
+{
+  "id": "string",
+  "title": "string",
+  "description": "string",
+  "tags": ["string"],
+  "media": ["https://url.com/image.jpg"],
+  "created": "2020-01-01T00:00:00.000Z",
+  "updated": "2020-01-01T00:00:00.000Z",
+  "endsAt": "2020-01-01T00:00:00.000Z",
+  "_count": {
+    "bids": 0
+  }
+}
+```
+
+
