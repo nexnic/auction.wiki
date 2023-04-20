@@ -33,10 +33,10 @@ The following design elements will be incorporated into the website
 
 ## Color Scheme:
 
-Primary Color: #211733
-Primary Color - Light: #523980
+Primary Color: #211733.
+Primary Color - Light: #523980.
 
-Secondary - Color: #BF18C2
+Secondary - Color: #BF18C2.
 
 ## Typography 
 
