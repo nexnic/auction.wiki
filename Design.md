@@ -20,12 +20,14 @@ The design goals for this website.
 
 The following design elements will be incorporated into the website
 
-- A top navigation bar with drop-down menu for profile, logo, search bar 
-- A bottom navigation bar with drop-up menu for home, profile's, filter, 
+- A top navigation bar with drop-down menu for profile, logo, search bar mobil ver
+- A bottom navigation bar with drop-up menu for home, profile's, filter, mobil ver
+- A side navigation bar with logo, and header, drop-down link to site. and bottom profile image, under name,token, logout btn, new auction. 
 - Laze loading api
 - A footer with links to important pages and contact information.
 - Customizable color schemes and layout options to meet the needs of different clients(WCA 3) 
 - SEO- Friendly design elements such as meta tags, alt tags and clean code for faster loading times
+
 
 ## Layout 
 
