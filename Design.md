@@ -38,6 +38,8 @@ Primary Color - Light: #523980.
 
 Secondary - Color: #BF18C2.
 
+gradient color: #1C1D34 #BF18C2 #211733 ;
+
 ## Typography 
 
 ## Conclusion: 
