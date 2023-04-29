@@ -45,17 +45,31 @@ gradient color: #1C1D34 #BF18C2 #211733 ;
 - [Fontawsome](https://fontawesome.com/)
 
 ** Home **
-[Home](https://fontawesome.com/icons/house?f=classic&s=solid)
+- [Home](https://fontawesome.com/icons/house?f=classic&s=solid)
+
 ** Pepoles **
-[Pepolse](https://fontawesome.com/icons/user-group?f=classic&s=solid)
+- [Pepolse](https://fontawesome.com/icons/user-group?f=classic&s=solid)
+
 ** Coins **
-[coins](https://fontawesome.com/icons/coins?f=classic&s=solid)
+- [coins](https://fontawesome.com/icons/coins?f=classic&s=solid)
+
 ** hand-holding **
-[hand-holding](https://fontawesome.com/icons/hand-holding-dollar?f=classic&s=solid)
+- [hand-holding](https://fontawesome.com/icons/hand-holding-dollar?f=classic&s=solid)
+
 ** Pluss ** 
-[Pluss](https://fontawesome.com/icons/plus?f=classic&s=solid)
+- [Pluss](https://fontawesome.com/icons/plus?f=classic&s=solid)
+
 ** Arrow Right **
-[Arrow_right](https://fontawesome.com/icons/play?f=classic&s=solid)
+- [Arrow_right](https://fontawesome.com/icons/play?f=classic&s=solid)
+
+**Arrow Bracket**
+-[Arrow-Bracket](https://fontawesome.com/icons/arrow-right-from-bracket?f=classic&s=solid) 
+
+**Gear**
+-[Gear](https://fontawesome.com/icons/gear?f=classic&s=solid)
+
+**User**
+-[User](https://fontawesome.com/icons/user?f=classic&s=solid)
 
 ## Typography 
 
