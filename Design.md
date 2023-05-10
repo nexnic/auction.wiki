@@ -74,6 +74,11 @@ gradient color: #1C1D34 #BF18C2 #211733 ;
 **Banner** 
 -[banner](https://fontawesome.com/icons/image?f=classic&s=solid)
 
+**Email**
+-[email](https://fontawesome.com/icons/envelope?f=classic&s=solid)
+
+**Password**
+-[Password](https://fontawesome.com/search?q=password&o=r&m=free)
 **[profile-image](https://fontawesome.com/icons/image-portrait?f=classic&s=solid)
 
 ## Typography 
