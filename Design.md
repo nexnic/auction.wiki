@@ -84,6 +84,11 @@ gradient color: #1C1D34 #BF18C2 #211733 ;
 **Logout**
 - [Logout](https://fontawesome.com/icons/right-from-bracket?f=classic&s=solid)
 
+**search**
+- [search](https://fontawesome.com/icons/magnifying-glass?f=classic&s=solid)
+**filter**
+- [filter](https://fontawesome.com/icons/filter?f=classic&s=solid)
+
 ## Typography 
 
 ## Conclusion: 
