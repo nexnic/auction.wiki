@@ -81,6 +81,9 @@ gradient color: #1C1D34 #BF18C2 #211733 ;
 -[Password](https://fontawesome.com/search?q=password&o=r&m=free)
 **[profile-image](https://fontawesome.com/icons/image-portrait?f=classic&s=solid)
 
+**Logout**
+- [Logout](https://fontawesome.com/icons/right-from-bracket?f=classic&s=solid)
+
 ## Typography 
 
 ## Conclusion: 
